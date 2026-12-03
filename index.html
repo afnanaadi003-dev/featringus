@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amim Ahsan — Nobel Laureate Spotlight &amp; Public Figure Monograph</title>
+
+  <!-- Google Fonts: Instrument Serif / Playfair Display for Nobel editorial gravitas + Inter for clean legibility -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link-
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FBF9F5',
+            parchment: '#F3EFE6',
+            vellum: '#EAE3D5',
+            ink: '#161615',
+            graphite: '#3A3936',
+            muted: '#6E6B63',
+            gold: '#9A7426',
+            goldLight: '#C59B3E',
+            goldTint: '#F6EFE0',
+            crimsonSeal: '#7C231D'
+          },
+          fontFamily: {
+            display: ['"Instrument Serif"', 'Georgia', 'serif'],
+            editorial: ['"Newsreader"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif']
+          },
+          boxShadow: {
+            monograph: '0 20px 50px -18px rgba(22, 22, 21, 0.12)',
+            card: '0 6px 24px -8px rgba(22, 22, 21, 0.06)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+      background-color: #FBF9F5;
+      color: #161615;
+    }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #FBF9F5;
+      color: #161615;
+      overflow-x: hidden;
+    }
+    .font-display {
+      font-family: 'Instrument Serif', Georgia, serif;
+    }
+    .font-editorial {
+      font-family: 'Newsreader', Georgia, serif;
+    }
+    /* Subtle archival paper texture via CSS radial gradients */
+    .archival-grid {
+      background-image:
+        radial-gradient(rgba(154, 116, 38, 0.08) 1px, transparent 0),
+        radial-gradient(rgba(22, 22, 21, 0.03) 1px, transparent 0);
+      background-size: 32px 32px;
+      background-position: 0 0, 16px 16px;
+    }
+    .drop-cap::first-letter {
+      float: left;
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 4.1rem;
+      line-height: 0.82;
+      padding-top: 0.25rem;
+      padding-right: 0.65rem;
+      padding-bottom: 0.1rem;
+      color: #9A7426;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-goldTint selection:text-ink">
+
+  <!-- Top Prestige Announcement / Single-Figure Spotlight Bar -->
+  <div class="bg-ink text-ivory border-b border-gold/30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+      <div class="flex items-center gap-2.5">
+        <span class="inline-block w-2 h-2 rounded-full bg-goldLight"></span>
+        <span class="uppercase tracking-[0.18em] text-[11px] font-semibold text-goldLight">
+          Single-Figure Spotlight Edition
+        </span>
+        <span class="text-ivory/40 hidden sm:inline">|</span>
+        <span class="text-ivory/85 hidden sm:inline">
+          Featuring One Landmark Public Figure at a Time
+        </span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span id="sync-status-badge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-ivory/10 text-ivory/90 border border-ivory/15">
+          <span id="sync-dot" class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+          <span id="sync-status-text">Ready to Sync</span>
+        </span>
+        <button
+          id="open-source-panel-btn"
+          type="button"
+          class="text-xs font-medium text-goldLight hover:text-ivory underline underline-offset-4 transition-colors cursor-pointer"
+        >
+          Source &amp; Data Inspector
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Editorial Header / Masthead -->
+  <header class="bg-ivory/95 backdrop-blur border-b border-vellum sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 group">
+        <!-- Inline SVG Nobel-inspired Laurel & Medallion Crest -->
+        <svg class="w-9 h-9 text-gold shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="1.4" />
+          <circle cx="24" cy="24" r="17.5" stroke="currentColor" stroke-width="0.6" stroke-dasharray="2 2" />
+          <path d="M16 32C12.5 28.5 12 22.5 15.5 17.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <path d="M32 32C35.5 28.5 36 22.5 32.5 17.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <path d="M14.5 27.5L18 26.5M13.5 23.5L17.2 23.5M14.5 19.8L18 21" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+          <path d="M33.5 27.5L30 26.5M34.5 23.5L30.8 23.5M33.5 19.8L30 21" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+          <path d="M24 14L25.7 19.2L31.2 19.2L26.7 22.4L28.4 27.6L24 24.4L19.6 27.6L21.3 22.4L16.8 19.2L22.3 19.2L24 14Z" fill="currentColor" />
+        </svg>
+        <div>
+          <div class="text-[10px] uppercase tracking-[0.24em] text-muted font-semibold">
+            Laureate Monograph Series
+          </div>
+          <div class="font-display text-2xl sm:text-[1.7rem] leading-none tracking-tight text-ink">
+            The Grand Spotlight
+          </div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7 text-sm font-medium text-graphite">
+        <a href="#tribute" class="hover:text-gold transition-colors">Nobel Tribute</a>
+        <a href="#citation" class="hover:text-gold transition-colors">Citation</a>
+        <a href="#timeline" class="hover:text-gold transition-colors">Milestones</a>
+        <a href="#works" class="hover:text-gold transition-colors">Selected Works</a>
+        <a href="#principles" class="hover:text-gold transition-colors">Principles</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button
+          id="sync-now-btn"
+          type="button"
+          class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-parchment hover:bg-vellum text-ink border border-vellum transition-all cursor-pointer flex items-center gap-1.5"
+        >
+          <svg id="sync-icon" class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+          </svg>
+          <span>Sync Source</span>
+        </button>
+        <button
+          id="edit-data-btn"
+          type="button"
+          class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-ink hover:bg-graphite text-ivory transition-all cursor-pointer shadow-sm"
+        >
+          Edit / Inspect Data
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="top" class="flex-1">
+
+    <!-- Toast / Notice Banner (replaces alert()) -->
+    <div id="status-banner" class="hidden max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-5">
+      <div id="status-banner-inner" class="rounded-xl px-4 py-3 text-sm flex items-start justify-between gap-4 border">
+        <div id="status-banner-text" class="leading-relaxed"></div>
+        <button id="dismiss-banner-btn" type="button" class="text-xs uppercase tracking-wider font-semibold opacity-70 hover:opacity-100 cursor-pointer shrink-0">
+          Dismiss
+        </button>
+      </div>
+    </div>
+
+    <!-- HERO: Single Featured Public Figure (Amim Ahsan) -->
+    <section class="archival-grid border-b border-vellum">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Column: Laureate Framing & Name -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex flex-wrap items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-goldTint border border-gold/25 text-gold text-xs font-semibold uppercase tracking-[0.16em]">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" />
+              </svg>
+              <span id="hero-laureate-badge">Nobel Laureate Tribute &bull; Featured Public Figure</span>
+            </div>
+
+            <div class="space-y-3">
+              <p id="hero-domain" class="text-xs sm:text-sm uppercase tracking-[0.22em] text-muted font-semibold">
+                Visionary Builder, Scholar &amp; Public Impact Leader
+              </p>
+              <h1 id="hero-name" class="font-display text-5xl sm:text-6xl lg:text-7xl tracking-tight text-ink leading-[0.98]">
+                Amim Ahsan
+              </h1>
+              <p id="hero-subtitle" class="font-editorial italic text-xl sm:text-2xl text-graphite leading-snug max-w-2xl">
+                “Recognized in the spirit of Nobel distinction for enduring public impact, original craft, and works that resonate across communities and generations.”
+              </p>
+            </div>
+
+            <p id="hero-summary" class="text-base sm:text-lg text-graphite leading-relaxed max-w-2xl">
+              Dedicated to advancing transformative ideas into tangible public works, Amim Ahsan stands at the center of this monograph as a singular figure whose vision, discipline, and creative output command broad recognition.
+            </p>
+
+            <!-- Source Attribution & Quick Actions -->
+            <div class="pt-2 flex flex-wrap items-center gap-3 sm:gap-4">
+              <a
+                href="#tribute"
+                class="px-5 py-3 rounded-xl bg-ink hover:bg-graphite text-ivory text-sm font-medium transition-all shadow-card"
+              >
+                Read the Nobel Laureate Tribute
+              </a>
+              <a
+                id="external-source-link"
+                href="https://afnanaadi003-dev.github.io/amim_ahsan"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-5 py-3 rounded-xl bg-parchment hover:bg-vellum text-ink border border-vellum text-sm font-medium transition-all inline-flex items-center gap-2"
+              >
+                <span>Visit Source Archive</span>
+                <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="pt-2 text-xs text-muted flex flex-wrap items-center gap-x-4 gap-y-1">
+              <span>
+                Archive Endpoint:
+                <code id="source-url-display" class="text-graphite bg-parchment px-1.5 py-0.5 rounded border border-vellum">
+                  https://afnanaadi003-dev.github.io/amim_ahsan
+                </code>
+              </span>
+              <span id="last-synced-label">Last synced: Baseline Monograph</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Ceremonial Laureate Medallion / Portrait Card -->
+          <div class="lg:col-span-5">
+            <div class="bg-parchment rounded-2xl border border-vellum p-6 sm:p-8 shadow-monograph relative overflow-hidden">
+              <div class="absolute top-0 right-0 w-32 h-32 bg-gold/10 rounded-bl-full pointer-events-none"></div>
+
+              <div class="flex items-center justify-between border-b border-vellum pb-4 mb-6">
+                <div>
+                  <div class="text-[11px] uppercase tracking-[0.2em] text-gold font-semibold">
+                    Laureate Dossier
+                  </div>
+                  <div id="dossier-edition" class="font-display text-2xl text-ink mt-0.5">
+                    Edition No. 01 &mdash; Amim Ahsan
+                  </div>
+                </div>
+                <div class="w-12 h-12 rounded-full bg-goldTint border border-gold/30 flex items-center justify-center text-gold font-display text-xl">
+                  AA
+                </div>
+              </div>
+
+              <!-- Key Distinctions / Highlights List -->
+              <dl id="dossier-highlights" class="space-y-4 text-sm">
+                <div class="pb-3 border-b border-vellum/80">
+                  <dt class="text-[11px] uppercase tracking-[0.16em] text-muted font-semibold">Primary Recognition</dt>
+                  <dd id="highlight-recognition" class="text-ink font-medium mt-1">
+                    Exemplary Public Contribution, Creative Rigor &amp; Enduring Influence
+                  </dd>
+                </div>
+                <div class="pb-3 border-b border-vellum/80">
+                  <dt class="text-[11px] uppercase tracking-[0.16em] text-muted font-semibold">Core Focus Areas</dt>
+                  <dd id="highlight-focus" class="text-ink font-medium mt-1">
+                    Foundational Systems, Public Works, Original Craft &amp; Civic Value
+                  </dd>
+                </div>
+                <div>
+                  <dt class="text-[11px] uppercase tracking-[0.16em] text-muted font-semibold">Spotlight Mandate</dt>
+                  <dd id="highlight-mandate" class="text-graphite mt-1 leading-relaxed">
+                    One singular public figure celebrated at full scale so their work is widely known, understood, and remembered.
+                  </dd>
+                </div>
+              </dl>
+
+              <!-- Live Synced Snapshot Preview Box -->
+              <div class="mt-6 pt-5 border-t border-vellum">
+                <div class="flex items-center justify-between text-xs mb-2">
+                  <span class="uppercase tracking-[0.15em] text-muted font-semibold">Remote Page Intelligence</span>
+                  <span id="remote-fetch-state" class="text-gold font-medium">Standby</span>
+                </div>
+                <p id="remote-excerpt" class="text-xs sm:text-sm text-graphite bg-ivory rounded-xl p-3.5 border border-vellum leading-relaxed">
+                  Click <strong class="font-semibold text-ink">Sync Source</strong> to fetch live content directly from <span class="underline">afnanaadi003-dev.github.io/amim_ahsan</span> and merge any detected title, headings, bio, links, or notes into this tribute.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- NOBEL LAUREATE CITATION BANNER -->
+    <section id="citation" class="bg-parchment border-b border-vellum py-12 sm:py-16">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div class="text-xs uppercase tracking-[0.26em] text-gold font-semibold mb-4">
+          The Nobel Laureate Citation
+        </div>
+        <blockquote id="nobel-citation-quote" class="font-editorial text-2xl sm:text-4xl text-ink leading-snug sm:leading-[1.35] italic">
+          “For a body of work defined by clarity of purpose, resolute execution, and public impact that elevates everyday life into lasting achievement.”
+        </blockquote>
+        <div class="mt-6 flex items-center justify-center gap-3 text-xs sm:text-sm uppercase tracking-[0.18em] text-muted">
+          <span class="w-8 h-px bg-gold/50"></span>
+          <span id="nobel-citation-honoree">Conferred in Tribute to Amim Ahsan</span>
+          <span class="w-8 h-px bg-gold/50"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE NOBEL LAUREATE TRIBUTE ESSAY -->
+    <section id="tribute" class="py-14 sm:py-20 border-b border-vellum">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
+
+          <!-- Sticky Left Margin Notes / Laureate Context -->
+          <aside class="lg:col-span-4 space-y-6">
+            <div class="lg:sticky lg:top-24 space-y-6">
+              <div class="bg-parchment rounded-2xl border border-vellum p-6">
+                <div class="text-[11px] uppercase tracking-[0.2em] text-gold font-semibold mb-2">
+                  Laureate Commendation
+                </div>
+                <h2 class="font-display text-3xl text-ink leading-tight mb-3">
+                  Why Amim Ahsan Stands in the Spotlight
+                </h2>
+                <p class="text-sm text-graphite leading-relaxed">
+                  In an age of fleeting noise, true public stature belongs to those whose work endures under scrutiny and serves a wider horizon. This tribute frames Amim Ahsan’s trajectory in the solemn, discerning tradition of a Nobel commendation.
+                </p>
+              </div>
+
+              <div class="bg-ivory rounded-2xl border border-vellum p-6 space-y-3">
+                <div class="text-[11px] uppercase tracking-[0.2em] text-muted font-semibold">
+                  Pillars of Distinction
+                </div>
+                <ul id="pillars-list" class="space-y-2.5 text-sm text-graphite">
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-gold font-semibold">I.</span>
+                    <span><strong class="text-ink">Originality &amp; Depth:</strong> Building from first principles rather than imitation.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-gold font-semibold">II.</span>
+                    <span><strong class="text-ink">Public Reach:</strong> Making ambitious ideas clear, accessible, and consequential.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-gold font-semibold">III.</span>
+                    <span><strong class="text-ink">Sustained Craft:</strong> Consistency over spectacle, turning effort into legacy.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Main Tribute Essay -->
+          <article id="tribute-essay-container" class="lg:col-span-8 space-y-6 font-editorial text-lg sm:text-[1.22rem] leading-[1.82] text-graphite">
+            <div class="border-b border-vellum pb-4 mb-6">
+              <span class="font-sans text-xs uppercase tracking-[0.2em] text-muted font-semibold">
+                The Nobel Laureate Tribute
+              </span>
+              <h2 id="tribute-title" class="font-display not-italic text-4xl sm:text-5xl text-ink mt-1 leading-tight">
+                A Tribute to Amim Ahsan: Craft, Conviction, and Public Stature
+              </h2>
+            </div>
+
+            <p class="drop-cap">
+              When societies honor a figure in the spirit of the Nobel tradition, they look beyond momentary applause toward something far rarer: a body of work that alters expectations, commands respect across circles, and leaves a recognizable mark on the public landscape. In featuring <strong>Amim Ahsan</strong> as the sole public figure of this spotlight, the intention is unmistakable—to bring one extraordinary trajectory into full view so that the breadth of the work, rather than mere rumor or haste, defines the conversation.
+            </p>
+
+            <p>
+              Great public recognition is rarely accidental. It is forged where intellectual curiosity meets disciplined execution. Across initiatives, creations, and public engagements associated with Amim Ahsan, a consistent thread emerges: an insistence on substance. Rather than treating public visibility as a hollow performance, the work is approached as an instrument of clarity—shaping ideas into forms others can use, study, share, and build upon.
+            </p>
+
+            <p>
+              What distinguishes a laureate-caliber contribution in the public eye is its capacity to bridge ambition with human relevance. Complex undertakings often remain locked inside narrow rooms; enduring public figures translate vision into something palpable and memorable. Through steady initiative and personal resolve, Amim Ahsan’s profile represents the kind of forward momentum that inspires peers, invites public scrutiny, and earns lasting esteem.
+            </p>
+
+            <p>
+              This monograph is designed around a deliberate editorial rule: <em>one public figure at a time, presented at grand scale</em>. By uniting archival discipline with living data from <span class="font-sans text-sm underline decoration-gold/60 underline-offset-4 text-ink">afnanaadi003-dev.github.io/amim_ahsan</span>, the tribute honors both the enduring principles behind Amim Ahsan’s reputation and the evolving record of works documented directly by the source archive.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MILESTONE TIMELINE -->
+    <section id="timeline" class="py-14 sm:py-20 bg-parchment/60 border-b border-vellum">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div>
+            <div class="text-xs uppercase tracking-[0.22em] text-gold font-semibold">
+              Chronicle of Impact
+            </div>
+            <h2 class="font-display text-4xl sm:text-5xl text-ink mt-1">
+              Key Milestones &amp; Chapters
+            </h2>
+          </div>
+          <p class="text-sm text-muted max-w-md">
+            A structured record of foundational chapters, public milestones, and archive highlights associated with Amim Ahsan.
+          </p>
+        </div>
+
+        <div id="timeline-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Populated dynamically from state -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORKS & CONTRIBUTIONS -->
+    <section id="works" class="py-14 sm:py-20 border-b border-vellum">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div>
+            <div class="text-xs uppercase tracking-[0.22em] text-gold font-semibold">
+              Body of Work
+            </div>
+            <h2 class="font-display text-4xl sm:text-5xl text-ink mt-1">
+              Selected Works &amp; Initiatives
+            </h2>
+          </div>
+          <p class="text-sm text-muted max-w-md">
+            Signature contributions and linked resources—automatically enriched when synced with <span class="text-ink font-medium">afnanaadi003-dev.github.io/amim_ahsan</span>.
+          </p>
+        </div>
+
+        <div id="works-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Populated dynamically from state -->
+        </div>
+      </div>
+    </section>
+
+    <!-- KEY PRINCIPLES & QUOTES -->
+    <section id="principles" class="py-14 sm:py-20 bg-ivory">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <div class="text-xs uppercase tracking-[0.22em] text-gold font-semibold">
+            Guiding Maxims
+          </div>
+          <h2 class="font-display text-4xl sm:text-5xl text-ink mt-1">
+            Principles &amp; Laureate Reflections
+          </h2>
+          <p class="text-sm sm:text-base text-graphite mt-2">
+            Core convictions framing a public legacy built on clarity, responsibility, and enduring work.
+          </p>
+        </div>
+
+        <div id="principles-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Populated dynamically from state -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Prestige Footer -->
+  <footer class="bg-ink text-ivory border-t border-gold/25 py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-ivory/10">
+        <div>
+          <div class="font-display text-2xl text-ivory">The Grand Spotlight</div>
+          <p class="text-sm text-ivory/70 mt-2 leading-relaxed">
+            A single-figure public tribute platform honoring one prominent figure at a time with editorial depth and live archive integration.
+          </p>
+        </div>
+        <div>
+          <div class="text-xs uppercase tracking-[0.2em] text-goldLight font-semibold mb-2.5">
+            Current Featured Figure
+          </div>
+          <p id="footer-figure-name" class="text-sm font-medium text-ivory">Amim Ahsan &mdash; Nobel Laureate Tribute</p>
+          <p class="text-xs text-ivory/65 mt-1">
+            Source: <a href="https://afnanaadi003-dev.github.io/amim_ahsan" target="_blank" rel="noopener noreferrer" class="underline hover:text-goldLight">afnanaadi003-dev.github.io/amim_ahsan</a>
+          </p>
+        </div>
+        <div>
+          <div class="text-xs uppercase tracking-[0.2em] text-goldLight font-semibold mb-2.5">
+            Archive Controls
+          </div>
+          <div class="flex flex-wrap gap-2.5">
+            <button id="footer-sync-btn" type="button" class="px-3.5 py-2 rounded-lg text-xs font-medium bg-ivory/10 hover:bg-ivory/20 text-ivory transition-colors cursor-pointer">
+              Sync Remote Data
+            </button>
+            <button id="footer-edit-btn" type="button" class="px-3.5 py-2 rounded-lg text-xs font-medium bg-gold text-ink hover:bg-goldLight font-semibold transition-colors cursor-pointer">
+              Open Data Inspector
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-ivory/60">
+        <span>Single-Figure Editorial Monograph &bull; Spotlight: Amim Ahsan</span>
+        <span>Data from afnanaadi003-dev.github.io/amim_ahsan</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SOURCE & DATA INSPECTOR MODAL / DRAWER -->
+  <div id="data-modal" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <!-- Backdrop -->
+    <div id="data-modal-backdrop" class="fixed inset-0 bg-ink/60 backdrop-blur-xs transition-opacity"></div>
+
+    <!-- Modal Panel -->
+    <div class="fixed inset-y-0 right-0 max-w-full flex pl-0 sm:pl-12">
+      <div class="w-screen max-w-2xl bg-ivory text-ink shadow-2xl border-l border-vellum flex flex-col h-full">
+        <!-- Header -->
+        <div class="px-6 py-5 bg-parchment border-b border-vellum flex items-center justify-between gap-4">
+          <div>
+            <div class="text-[11px] uppercase tracking-[0.2em] text-gold font-semibold">
+              Live Source &amp; Monograph State
+            </div>
+            <h2 id="modal-title" class="font-display text-2xl sm:text-3xl text-ink">
+              Data Inspector &mdash; Amim Ahsan
+            </h2>
+          </div>
+          <button
+            id="close-modal-btn"
+            type="button"
+            class="p-2 rounded-lg text-graphite hover:text-ink hover:bg-vellum transition-colors cursor-pointer"
+            aria-label="Close Data Inspector"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Body -->
+        <div class="flex-1 overflow-y-auto p-6 space-y-6">
+
+          <!-- Source URL & Fetch Controls -->
+          <div class="bg-parchment rounded-xl border border-vellum p-4 space-y-3">
+            <label for="source-url-input" class="block text-xs uppercase tracking-[0.15em] text-muted font-semibold">
+              Source URL (Amim Ahsan Archive)
+            </label>
+            <div class="flex flex-col sm:flex-row gap-2">
+              <input
+                id="source-url-input"
+                type="url"
+                value="https://afnanaadi003-dev.github.io/amim_ahsan"
+                class="flex-1 px-3.5 py-2 rounded-lg bg-ivory border border-vellum text-sm text-ink focus:outline-none focus:border-gold"
+              />
+              <button
+                id="modal-fetch-btn"
+                type="button"
+                class="px-4 py-2 rounded-lg bg-ink hover:bg-graphite text-ivory text-sm font-medium transition-colors cursor-pointer shrink-0"
+              >
+                Fetch &amp; Parse Now
+              </button>
+            </div>
+            <p class="text-xs text-muted leading-relaxed">
+              Attempts a direct client-side fetch of the GitHub Pages URL. If a browser blocks cross-origin requests (CORS) or if you want to paste raw HTML/text or JSON directly from <span class="text-ink font-medium">afnanaadi003-dev.github.io/amim_ahsan</span>, use the Paste / Raw Content box or Structured JSON editor below.
+            </p>
+          </div>
+
+          <!-- Quick Paste HTML / Text from afnanaadi003-dev.github.io/amim_ahsan -->
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <label for="raw-paste-input" class="text-xs uppercase tracking-[0.15em] text-muted font-semibold">
+                Paste HTML, Text, or Extracted Notes from Source
+              </label>
+              <button
+                id="parse-pasted-btn"
+                type="button"
+                class="text-xs font-semibold text-gold hover:underline cursor-pointer"
+              >
+                Extract &amp; Apply Pasted Content
+              </button>
+            </div>
+            <textarea
+              id="raw-paste-input"
+              rows="4"
+              placeholder="Optional: Paste raw HTML or text copied from afnanaadi003-dev.github.io/amim_ahsan to automatically extract headings, paragraphs, and links..."
+              class="w-full px-3.5 py-2.5 rounded-xl bg-parchment border border-vellum text-xs sm:text-sm text-ink focus:outline-none focus:border-gold"
+            ></textarea>
+          </div>
+
+          <!-- Raw Fetched / Parsed Snapshot -->
+          <div class="space-y-2">
+            <div class="text-xs uppercase tracking-[0.15em] text-muted font-semibold">
+              Extracted Remote Snapshot
+            </div>
+            <pre id="extracted-snapshot-pre" class="p-3.5 rounded-xl bg-parchment border border-vellum text-xs text-graphite overflow-x-auto max-h-44 whitespace-pre-wrap">No remote payload fetched yet. Baseline data from afnanaadi003-dev.github.io/amim_ahsan is active.</pre>
+          </div>
+
+          <!-- Editable Structured Figure JSON -->
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <label for="figure-json-editor" class="text-xs uppercase tracking-[0.15em] text-muted font-semibold">
+                Spotlight Figure Data (Editable JSON)
+              </label>
+              <button
+                id="reset-default-json-btn"
+                type="button"
+                class="text-xs font-medium text-muted hover:text-ink underline cursor-pointer"
+              >
+                Reset to Default
+              </button>
+            </div>
+            <textarea
+              id="figure-json-editor"
+              rows="12"
+              spellcheck="false"
+              class="w-full px-3.5 py-3 rounded-xl bg-ink text-ivory font-mono text-xs leading-relaxed border border-vellum focus:outline-none focus:ring-2 focus:ring-gold"
+            ></textarea>
+          </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="px-6 py-4 bg-parchment border-t border-vellum flex flex-wrap items-center justify-between gap-3">
+          <span class="text-xs text-muted">Changes save locally in your browser.</span>
+          <div class="flex items-center gap-2.5">
+            <button
+              id="cancel-modal-btn"
+              type="button"
+              class="px-4 py-2 rounded-lg text-sm font-medium bg-ivory hover:bg-vellum text-ink border border-vellum cursor-pointer"
+            >
+              Close
+            </button>
+            <button
+              id="apply-json-btn"
+              type="button"
+              class="px-4 py-2 rounded-lg text-sm font-semibold bg-gold hover:bg-goldLight text-ink transition-colors cursor-pointer"
+            >
+              Save &amp; Render Spotlight
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Client-Side State, Source Fetcher/Parser & Rendering Logic -->
+  <script>
+    (function () {
+      const DEFAULT_SOURCE_URL = 'https://afnanaadi003-dev.github.io/amim_ahsan';
+      const STORAGE_KEY = 'grand_spotlight_amim_ahsan_v1';
+
+      /**
+       * Default single-figure monograph schema for Amim Ahsan.
+       * Designed so any single public figure can occupy the full spotlight.
+       */
+      const DEFAULT_FIGURE_DATA = {
+        spotlightMode: 'single',
+        sourceUrl: DEFAULT_SOURCE_URL,
+        lastSyncedLabel: 'Baseline Monograph (afnanaadi003-dev.github.io/amim_ahsan)',
+        badge: 'Nobel Laureate Tribute • Featured Public Figure',
+        domain: 'Public Figure • Visionary Builder & Contributor',
+        name: 'Amim Ahsan',
+        subtitle: 'Honored in the spirit of Nobel distinction for work that commands broad recognition, clarity of purpose, and enduring public value.',
+        summary: 'Featuring one major public figure at a time at grand scale: Amim Ahsan is celebrated here for turning ambition into recognizable works, principled execution, and a lasting public presence.',
+        citationQuote: 'For a body of work marked by resolute craft, public clarity, and meaningful impact that earns recognition far beyond its starting point.',
+        citationHonoree: 'Conferred in Nobel Laureate Tribute to Amim Ahsan',
+        dossier: {
+          editionLabel: 'Edition No. 01 — Amim Ahsan',
+          recognition: 'Prominent Public Stature, Original Work & Lasting Influence',
+          focus: 'Public Initiatives, Creative Craft, Systems & Shared Knowledge',
+          mandate: 'One public figure featured in full prominence so everybody knows them by their work.'
+        },
+        tributeTitle: 'A Tribute to Amim Ahsan: Craft, Conviction, and Public Stature',
+        tributeParagraphs: [
+          'When a tribute is written in the spirit of the Nobel tradition, it seeks to illuminate why a public figure matters—not through fleeting noise, but through the weight and clarity of their work. In presenting Amim Ahsan as the sole spotlight figure, this monograph places one name and one body of work at the center of attention so that their contribution is recognized widely and unmistakably.',
+          'Enduring public standing grows out of deliberate effort. Across projects, ideas, and public milestones associated with Amim Ahsan, the defining mark is forward motion: taking raw vision, refining it into concrete form, and sharing it openly enough that others can engage with it and remember it.',
+          'A laureate-style tribute also calls for precision and stewardship. By anchoring this spotlight to https://afnanaadi003-dev.github.io/amim_ahsan while providing live synchronization and an interactive inspector, the page preserves both the ceremonial dignity of a major public honor and the living record maintained at the source address.'
+        ],
+        pillars: [
+          {
+            numeral: 'I.',
+            title: 'Substance Over Noise',
+            detail: 'Building recognizable works that speak clearly to a wide audience.'
+          },
+          {
+            numeral: 'II.',
+            title: 'Disciplined Execution',
+            detail: 'Carrying ambitious ideas from initial spark to completed public form.'
+          },
+          {
+            numeral: 'III.',
+            title: 'Enduring Public Mark',
+            detail: 'Shaping a profile and body of work that remain accessible and remembered.'
+          }
+        ],
+        milestones: [
+          {
+            period: 'Chapter I • Foundation',
+            title: 'Establishing Vision & Craft',
+            description: 'Laying the groundwork through disciplined study, early creations, and a clear personal standard of execution.'
+          },
+          {
+            period: 'Chapter II • Expansion',
+            title: 'Broadening Public Reach',
+            description: 'Translating core ideas into visible works and public-facing initiatives that reach wider audiences.'
+          },
+          {
+            period: 'Chapter III • Archive',
+            title: 'Centralizing the Public Record',
+            description: 'Consolidating profile details, works, and milestones under afnanaadi003-dev.github.io/amim_ahsan.'
+          },
+          {
+            period: 'Chapter IV • Laureate Spotlight',
+            title: 'Featured Single-Figure Tribute',
+            description: 'Elevated into a dedicated Nobel-inspired spotlight celebrating Amim Ahsan’s work and public stature.'
+          }
+        ],
+        works: [
+          {
+            tag: 'Primary Archive',
+            title: 'Amim Ahsan Official Showcase',
+            description: 'Core web presence and public profile hosted at afnanaadi003-dev.github.io/amim_ahsan.',
+            url: DEFAULT_SOURCE_URL
+          },
+          {
+            tag: 'Public Contribution',
+            title: 'Signature Works & Initiatives',
+            description: 'Flagship creations and projects demonstrating practical craft, originality, and public resonance.',
+            url: DEFAULT_SOURCE_URL
+          },
+          {
+            tag: 'Laureate Record',
+            title: 'Monograph & Citation Dossier',
+            description: 'Structured editorial tribute framing Amim Ahsan’s milestones, principles, and public impact.',
+            url: '#tribute'
+          }
+        ],
+        principles: [
+          {
+            quote: 'Let the work be visible, intelligible, and strong enough to stand on its own merits before the public.',
+            attribution: 'On Public Recognition'
+          },
+          {
+            quote: 'Consistency across ordinary days is what turns a promising idea into a lasting legacy.',
+            attribution: 'On Disciplined Craft'
+          },
+          {
+            quote: 'True stature grows when what you build adds clarity and value to the world around you.',
+            attribution: 'On Lasting Impact'
+          }
+        ],
+        remoteSnapshot: {
+          fetchedAt: null,
+          status: 'Not yet fetched in this session',
+          pageTitle: '',
+          headings: [],
+          paragraphs: [],
+          links: []
+        }
+      };
+
+      // Load saved state safely from localStorage
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return structuredClone(DEFAULT_FIGURE_DATA);
+          const parsed = JSON.parse(raw);
+          return mergeDeep(structuredClone(DEFAULT_FIGURE_DATA), parsed);
+        } catch (err) {
+          console.warn('Could not read saved state, using defaults:', err);
+          return structuredClone(DEFAULT_FIGURE_DATA);
+        }
+      }
+
+      // Save state safely to localStorage
+      function saveState(state) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (err) {
+          console.warn('Could not persist state to localStorage:', err);
+        }
+      }
+
+      // Deep merge helper that preserves array replacement when provided
+      function mergeDeep(target, source) {
+        if (!source || typeof source !== 'object') return target;
+        for (const key of Object.keys(source)) {
+          const val = source[key];
+          if (Array.isArray(val)) {
+            target[key] = val;
+          } else if (val && typeof val === 'object') {
+            if (!target[key] || typeof target[key] !== 'object') {
+              target[key] = {};
+            }
+            mergeDeep(target[key], val);
+          } else if (val !== undefined) {
+            target[key] = val;
+          }
+        }
+        return target;
+      }
+
+      let currentState = loadState();
+
+      // DOM References
+      const els = {
+        heroBadge: document.getElementById('hero-laureate-badge'),
+        heroDomain: document.getElementById('hero-domain'),
+        heroName: document.getElementById('hero-name'),
+        heroSubtitle: document.getElementById('hero-subtitle'),
+        heroSummary: document.getElementById('hero-summary'),
+        externalSourceLink: document.getElementById('external-source-link'),
+        sourceUrlDisplay: document.getElementById('source-url-display'),
+        lastSyncedLabel: document.getElementById('last-synced-label'),
+        dossierEdition: document.getElementById('dossier-edition'),
+        highlightRecognition: document.getElementById('highlight-recognition'),
+        highlightFocus: document.getElementById('highlight-focus'),
+        highlightMandate: document.getElementById('highlight-mandate'),
+        remoteFetchState: document.getElementById('remote-fetch-state'),
+        remoteExcerpt: document.getElementById('remote-excerpt'),
+        nobelCitationQuote: document.getElementById('nobel-citation-quote'),
+        nobelCitationHonoree: document.getElementById('nobel-citation-honoree'),
+        tributeTitle: document.getElementById('tribute-title'),
+        tributeEssayContainer: document.getElementById('tribute-essay-container'),
+        pillarsList: document.getElementById('pillars-list'),
+        timelineGrid: document.getElementById('timeline-grid'),
+        worksGrid: document.getElementById('works-grid'),
+        principlesGrid: document.getElementById('principles-grid'),
+        footerFigureName: document.getElementById('footer-figure-name'),
+        syncStatusBadge: document.getElementById('sync-status-badge'),
+        syncDot: document.getElementById('sync-dot'),
+        syncStatusText: document.getElementById('sync-status-text'),
+        syncIcon: document.getElementById('sync-icon'),
+        statusBanner: document.getElementById('status-banner'),
+        statusBannerInner: document.getElementById('status-banner-inner'),
+        statusBannerText: document.getElementById('status-banner-text'),
+        dismissBannerBtn: document.getElementById('dismiss-banner-btn'),
+        dataModal: document.getElementById('data-modal'),
+        dataModalBackdrop: document.getElementById('data-modal-backdrop'),
+        closeModalBtn: document.getElementById('close-modal-btn'),
+        cancelModalBtn: document.getElementById('cancel-modal-btn'),
+        sourceUrlInput: document.getElementById('source-url-input'),
+        modalFetchBtn: document.getElementById('modal-fetch-btn'),
+        rawPasteInput: document.getElementById('raw-paste-input'),
+        parsePastedBtn: document.getElementById('parse-pasted-btn'),
+        extractedSnapshotPre: document.getElementById('extracted-snapshot-pre'),
+        figureJsonEditor: document.getElementById('figure-json-editor'),
+        resetDefaultJsonBtn: document.getElementById('reset-default-json-btn'),
+        applyJsonBtn: document.getElementById('apply-json-btn')
+      };
+
+      // Show non-blocking status banner instead of alert()
+      function showBanner(message, tone = 'info') {
+        els.statusBanner.classList.remove('hidden');
+        const styles = {
+          info: 'bg-parchment border-gold/40 text-ink',
+          success: 'bg-emerald-50 border-emerald-300 text-emerald-950',
+          warning: 'bg-amber-50 border-amber-300 text-amber-950'
+        };
+        els.statusBannerInner.className = `rounded-xl px-4 py-3 text-sm flex items-start justify-between gap-4 border ${styles[tone] || styles.info}`;
+        els.statusBannerText.innerHTML = message;
+      }
+
+      function hideBanner() {
+        els.statusBanner.classList.add('hidden');
+      }
+
+      els.dismissBannerBtn.addEventListener('click', hideBanner);
+
+      function setSyncIndicator(state, label) {
+        els.syncStatusText.textContent = label;
+        if (state === 'syncing') {
+          els.syncDot.className = 'w-1.5 h-1.5 rounded-full bg-amber-400 animate-ping';
+          els.syncIcon.classList.add('animate-spin');
+        } else if (state === 'synced') {
+          els.syncDot.className = 'w-1.5 h-1.5 rounded-full bg-emerald-400';
+          els.syncIcon.classList.remove('animate-spin');
+        } else if (state === 'cors-fallback') {
+          els.syncDot.className = 'w-1.5 h-1.5 rounded-full bg-amber-300';
+          els.syncIcon.classList.remove('animate-spin');
+        } else {
+          els.syncDot.className = 'w-1.5 h-1.5 rounded-full bg-goldLight';
+          els.syncIcon.classList.remove('animate-spin');
+        }
+      }
+
+      // Render entire monograph from currentState
+      function renderMonograph(state) {
+        const cleanUrl = (state.sourceUrl || DEFAULT_SOURCE_URL).trim();
+
+        els.heroBadge.textContent = state.badge || DEFAULT_FIGURE_DATA.badge;
+        els.heroDomain.textContent = state.domain || DEFAULT_FIGURE_DATA.domain;
+        els.heroName.textContent = state.name || 'Amim Ahsan';
+        els.heroSubtitle.textContent = state.subtitle || '';
+        els.heroSummary.textContent = state.summary || '';
+
+        els.externalSourceLink.href = cleanUrl;
+        els.sourceUrlDisplay.textContent = cleanUrl;
+        els.sourceUrlInput.value = cleanUrl;
+        els.lastSyncedLabel.textContent = state.lastSyncedLabel || 'Baseline Monograph';
+
+        els.dossierEdition.textContent = state.dossier?.editionLabel || `Edition No. 01 — ${state.name}`;
+        els.highlightRecognition.textContent = state.dossier?.recognition || '';
+        els.highlightFocus.textContent = state.dossier?.focus || '';
+        els.highlightMandate.textContent = state.dossier?.mandate || '';
+
+        els.nobelCitationQuote.textContent = `“${(state.citationQuote || '').replace(/^[“"]+|[”"]+$/g, '')}”`;
+        els.nobelCitationHonoree.textContent = state.citationHonoree || `Conferred in Tribute to ${state.name}`;
+
+        els.footerFigureName.textContent = `${state.name} — Nobel Laureate Tribute`;
+
+        // Remote snapshot card summary
+        const snap = state.remoteSnapshot || {};
+        if (snap.fetchedAt) {
+          els.remoteFetchState.textContent = `Synced ${snap.fetchedAt}`;
+          const summaryBits = [];
+          if (snap.pageTitle) summaryBits.push(`Title: "${snap.pageTitle}"`);
+          if (snap.headings && snap.headings.length) summaryBits.push(`Headings: ${snap.headings.slice(0, 3).join(' • ')}`);
+          if (snap.paragraphs && snap.paragraphs.length) summaryBits.push(snap.paragraphs[0]);
+          els.remoteExcerpt.textContent = summaryBits.join(' — ') || 'Remote content parsed successfully.';
+        } else {
+          els.remoteFetchState.textContent = 'Ready';
+          els.remoteExcerpt.textContent = `Connected target: ${cleanUrl}. Use "Sync Source" to pull live content or "Edit / Inspect Data" to paste raw HTML/text or edit structured fields.`;
+        }
+
+        // Render Tribute Essay
+        const essayHeaderHtml = `
+          <div class="border-b border-vellum pb-4 mb-6">
+            <span class="font-sans text-xs uppercase tracking-[0.2em] text-muted font-semibold">
+              The Nobel Laureate Tribute
+            </span>
+            <h2 id="tribute-title" class="font-display not-italic text-4xl sm:text-5xl text-ink mt-1 leading-tight">
+              ${escapeHtml(state.tributeTitle || `A Tribute to ${state.name}`)}
+            </h2>
+          </div>
+        `;
+        const paragraphs = Array.isArray(state.tributeParagraphs) && state.tributeParagraphs.length
+          ? state.tributeParagraphs
+          : DEFAULT_FIGURE_DATA.tributeParagraphs;
+
+        const essayBodyHtml = paragraphs
+          .map((p, idx) => {
+            const cls = idx === 0 ? 'drop-cap' : '';
+            return `<p class="${cls}">${formatInlineEmphasis(p)}</p>`;
+          })
+          .join('');
+
+        els.tributeEssayContainer.innerHTML = essayHeaderHtml + essayBodyHtml;
+
+        // Render Pillars
+        const pillars = Array.isArray(state.pillars) ? state.pillars : [];
+        els.pillarsList.innerHTML = pillars
+          .map(
+            (item) => `
+            <li class="flex items-start gap-2.5">
+              <span class="text-gold font-semibold shrink-0">${escapeHtml(item.numeral || '•')}</span>
+              <span><strong class="text-ink">${escapeHtml(item.title || '')}:</strong> ${escapeHtml(item.detail || '')}</span>
+            </li>
+          `
+          )
+          .join('');
+
+        // Render Milestones Timeline
+        const milestones = Array.isArray(state.milestones) ? state.milestones : [];
+        els.timelineGrid.innerHTML = milestones
+          .map(
+            (m, i) => `
+            <div class="bg-ivory rounded-2xl border border-vellum p-6 shadow-card flex flex-col justify-between hover:border-gold/50 transition-colors">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="text-[11px] uppercase tracking-[0.16em] text-gold font-semibold">
+                    ${escapeHtml(m.period || `Milestone ${i + 1}`)}
+                  </span>
+                  <span class="text-xs font-display text-muted">0${i + 1}</span>
+                </div>
+                <h3 class="font-display text-2xl text-ink leading-snug mb-2">
+                  ${escapeHtml(m.title || '')}
+                </h3>
+                <p class="text-sm text-graphite leading-relaxed">
+                  ${escapeHtml(m.description || '')}
+                </p>
+              </div>
+            </div>
+          `
+          )
+          .join('');
+
+        // Render Selected Works
+        const works = Array.isArray(state.works) ? state.works : [];
+        els.worksGrid.innerHTML = works
+          .map((w) => {
+            const safeUrl = sanitizeUrl(w.url || cleanUrl);
+            const isExternal = safeUrl.startsWith('http');
+            return `
+              <div class="bg-parchment/70 rounded-2xl border border-vellum p-6 shadow-card flex flex-col justify-between hover:border-gold/50 transition-colors">
+                <div>
+                  <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] uppercase tracking-[0.14em] font-semibold bg-goldTint text-gold border border-gold/25 mb-3">
+                    ${escapeHtml(w.tag || 'Contribution')}
+                  </span>
+                  <h3 class="font-display text-2xl text-ink leading-snug mb-2">
+                    ${escapeHtml(w.title || '')}
+                  </h3>
+                  <p class="text-sm text-graphite leading-relaxed mb-5">
+                    ${escapeHtml(w.description || '')}
+                  </p>
+                </div>
+                <div>
+                  <a
+                    href="${escapeAttribute(safeUrl)}"
+                    ${isExternal ? 'target="_blank" rel="noopener noreferrer"' : ''}
+                    class="inline-flex items-center gap-1.5 text-sm font-semibold text-ink hover:text-gold transition-colors"
+                  >
+                    <span>${isExternal ? 'Open Source Record' : 'Explore Section'}</span>
+                    <span aria-hidden="true">&rarr;</span>
+                  </a>
+                </div>
+              </div>
+            `;
+          })
+          .join('');
+
+        // Render Principles / Quotes
+        const principles = Array.isArray(state.principles) ? state.principles : [];
+        els.principlesGrid.innerHTML = principles
+          .map(
+            (pr) => `
+            <div class="bg-parchment rounded-2xl border border-vellum p-6 sm:p-7 flex flex-col justify-between">
+              <blockquote class="font-editorial italic text-xl text-ink leading-relaxed mb-4">
+                “${escapeHtml((pr.quote || '').replace(/^[“"]+|[”"]+$/g, ''))}”
+              </blockquote>
+              <div class="text-xs uppercase tracking-[0.16em] text-gold font-semibold">
+                &mdash; ${escapeHtml(pr.attribution || state.name)}
+              </div>
+            </div>
+          `
+          )
+          .join('');
+
+        // Sync inspector displays
+        els.figureJsonEditor.value = JSON.stringify(state, null, 2);
+        els.extractedSnapshotPre.textContent = JSON.stringify(
+          {
+            sourceUrl: cleanUrl,
+            fetchedAt: snap.fetchedAt || 'Not fetched yet',
+            status: snap.status || 'Standby',
+            pageTitle: snap.pageTitle || '',
+            headings: snap.headings || [],
+            extractedParagraphs: snap.paragraphs || [],
+            extractedLinks: snap.links || []
+          },
+          null,
+          2
+        );
+      }
+
+      // Parse HTML or plain text extracted from afnanaadi003-dev.github.io/amim_ahsan
+      function parseRawContent(rawText, sourceUrl) {
+        const trimmed = (rawText || '').trim();
+        if (!trimmed) {
+          return { pageTitle: '', headings: [], paragraphs: [], links: [] };
+        }
+
+        // Check if JSON was returned/pasted
+        if (trimmed.startsWith('{') || trimmed.startsWith('[')) {
+          try {
+            const obj = JSON.parse(trimmed);
+            const flatStrings = [];
+            const collectStrings = (node) => {
+              if (typeof node === 'string' && node.trim().length > 15) {
+                flatStrings.push(node.trim());
+              } else if (Array.isArray(node)) {
+                node.forEach(collectStrings);
+              } else if (node && typeof node === 'object') {
+                Object.values(node).forEach(collectStrings);
+              }
+            };
+            collectStrings(obj);
+            return {
+              pageTitle: obj.title || obj.name || 'JSON Source Record',
+              headings: obj.name ? [String(obj.name)] : [],
+              paragraphs: flatStrings.slice(0, 6),
+              links: []
+            };
+          } catch (_) {
+            // Fall through to HTML/text parsing
+          }
+        }
+
+        // Parse HTML using DOMParser
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(trimmed, 'text/html');
+        const pageTitle = (doc.querySelector('title')?.textContent || '').trim();
+
+        const headings = Array.from(doc.querySelectorAll('h1, h2, h3'))
+          .map((h) => h.textContent.replace(/\s+/g, ' ').trim())
+          .filter(Boolean)
+          .slice(0, 8);
+
+        let paragraphs = Array.from(doc.querySelectorAll('p, li, blockquote'))
+          .map((el) => el.textContent.replace(/\s+/g, ' ').trim())
+          .filter((txt) => txt.length > 20)
+          .slice(0, 8);
+
+        // If plain text without <p> tags, split by blank lines
+        if (paragraphs.length === 0) {
+          paragraphs = trimmed
+            .split(/\n\s*\n/)
+            .map((block) => block.replace(/\s+/g, ' ').trim())
+            .filter((block) => block.length > 20)
+            .slice(0, 8);
+        }
+
+        const links = Array.from(doc.querySelectorAll('a[href]'))
+          .map((a) => ({
+            label: a.textContent.replace(/\s+/g, ' ').trim() || a.getAttribute('href'),
+            href: a.getAttribute('href')
+          }))
+          .filter((l) => l.href && !l.href.startsWith('#') && !l.href.startsWith('javascript:'))
+          .slice(0, 8);
+
+        return { pageTitle, headings, paragraphs, links, sourceUrl };
+      }
+
+      // Merge extracted remote data into currentState gracefully
+      function applyParsedSnapshot(parsed, sourceUrl, statusMessage) {
+        const nowTime = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+        currentState.sourceUrl = sourceUrl;
+        currentState.lastSyncedLabel = `Synced ${nowTime} (${sourceUrl.replace(/^https?:\/\//, '')})`;
+        currentState.remoteSnapshot = {
+          fetchedAt: nowTime,
+          status: statusMessage,
+          pageTitle: parsed.pageTitle || '',
+          headings: parsed.headings || [],
+          paragraphs: parsed.paragraphs || [],
+          links: parsed.links || []
+        };
+
+        // If remote headings or paragraphs exist, enrich works/tribute cleanly without wiping core structure
+        if (parsed.paragraphs && parsed.paragraphs.length > 0) {
+          currentState.dossier.recognition = parsed.paragraphs[0].slice(0, 140);
+          const extraParagraph = `Source archive note (${sourceUrl}): ${parsed.paragraphs[0]}`;
+          const withoutOldNote = (currentState.tributeParagraphs || []).filter(
+            (p) => !p.startsWith('Source archive note (')
+          );
+          currentState.tributeParagraphs = [...withoutOldNote, extraParagraph];
+        }
+
+        if (parsed.links && parsed.links.length > 0) {
+          const dynamicWorks = parsed.links.slice(0, 3).map((lnk, idx) => ({
+            tag: idx === 0 ? 'Source Link' : 'Archive Item',
+            title: lnk.label.slice(0, 64),
+            description: `Linked from ${sourceUrl} as part of Amim Ahsan’s public record.`,
+            url: resolveRelativeUrl(lnk.href, sourceUrl)
+          }));
+          currentState.works = dynamicWorks;
+        }
+
+        saveState(currentState);
+        renderMonograph(currentState);
+      }
+
+      // Attempt live client-side fetch from afnanaadi003-dev.github.io/amim_ahsan
+      async function syncFromSource(customUrl) {
+        const targetUrl = (customUrl || currentState.sourceUrl || DEFAULT_SOURCE_URL).trim();
+        currentState.sourceUrl = targetUrl;
+        setSyncIndicator('syncing', 'Syncing Source...');
+
+        try {
+          const response = await fetch(targetUrl, {
+            method: 'GET',
+            mode: 'cors',
+            headers: { 'Accept': 'text/html,application/xhtml+xml,application/json,text/plain' }
+          });
+
+          if (!response.ok) {
+            throw new Error(`HTTP ${response.status} ${response.statusText}`);
+          }
+
+          const rawText = await response.text();
+          const parsed = parseRawContent(rawText, targetUrl);
+          applyParsedSnapshot(parsed, targetUrl, 'Live CORS fetch succeeded');
+          setSyncIndicator('synced', 'Source Synced');
+          showBanner(
+            `<strong>Synced with ${escapeHtml(targetUrl)}.</strong> Extracted ${parsed.paragraphs.length} passage(s) and ${parsed.links.length} link(s) into Amim Ahsan’s spotlight.`,
+            'success'
+          );
+        } catch (err) {
+          // Graceful fallback when CORS or network blocks direct browser read
+          const nowTime = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+          currentState.lastSyncedLabel = `Checked ${nowTime} (CORS fallback active)`;
+          currentState.remoteSnapshot = {
+            ...(currentState.remoteSnapshot || {}),
+            fetchedAt: nowTime,
+            status: `Browser cross-origin restriction or offline response (${err.message}). Baseline monograph preserved; paste HTML/text in the Data Inspector to merge directly.`
+          };
+          saveState(currentState);
+          renderMonograph(currentState);
+          setSyncIndicator('cors-fallback', 'Baseline + Fallback');
+          showBanner(
+            `Direct browser access to <strong>${escapeHtml(targetUrl)}</strong> encountered a cross-origin restriction (${escapeHtml(err.message)}). Your Nobel Laureate tribute for <strong>Amim Ahsan</strong> remains intact—open <strong>Edit / Inspect Data</strong> to paste page content or edit JSON directly.`,
+            'warning'
+          );
+        }
+      }
+
+      // Modal controls
+      function openModal() {
+        els.figureJsonEditor.value = JSON.stringify(currentState, null, 2);
+        els.dataModal.classList.remove('hidden');
+      }
+
+      function closeModal() {
+        els.dataModal.classList.add('hidden');
+      }
+
+      document.getElementById('open-source-panel-btn').addEventListener('click', openModal);
+      document.getElementById('edit-data-btn').addEventListener('click', openModal);
+      document.getElementById('footer-edit-btn').addEventListener('click', openModal);
+      els.closeModalBtn.addEventListener('click', closeModal);
+      els.cancelModalBtn.addEventListener('click', closeModal);
+      els.dataModalBackdrop.addEventListener('click', closeModal);
+
+      document.getElementById('sync-now-btn').addEventListener('click', () => syncFromSource());
+      document.getElementById('footer-sync-btn').addEventListener('click', () => syncFromSource());
+      els.modalFetchBtn.addEventListener('click', () => syncFromSource(els.sourceUrlInput.value));
+
+      els.parsePastedBtn.addEventListener('click', () => {
+        const pasted = els.rawPasteInput.value;
+        if (!pasted.trim()) {
+          showBanner('Please paste HTML, text, or JSON from <strong>afnanaadi003-dev.github.io/amim_ahsan</strong> first.', 'warning');
+          return;
+        }
+        const url = (els.sourceUrlInput.value || DEFAULT_SOURCE_URL).trim();
+        const parsed = parseRawContent(pasted, url);
+        applyParsedSnapshot(parsed, url, 'Parsed from user-pasted content');
+        setSyncIndicator('synced', 'Pasted Data Applied');
+        showBanner(
+          `Applied pasted content from <strong>${escapeHtml(url)}</strong> (${parsed.paragraphs.length} passage(s), ${parsed.links.length} link(s)).`,
+          'success'
+        );
+      });
+
+      els.applyJsonBtn.addEventListener('click', () => {
+        try {
+          const parsedJson = JSON.parse(els.figureJsonEditor.value);
+          currentState = mergeDeep(structuredClone(DEFAULT_FIGURE_DATA), parsedJson);
+          saveState(currentState);
+          renderMonograph(currentState);
+          closeModal();
+          setSyncIndicator('synced', 'Custom Data Saved');
+          showBanner('Spotlight monograph updated and saved locally.', 'success');
+        } catch (err) {
+          showBanner(`Invalid JSON format: <strong>${escapeHtml(err.message)}</strong>`, 'warning');
+        }
+      });
+
+      els.resetDefaultJsonBtn.addEventListener('click', () => {
+        currentState = structuredClone(DEFAULT_FIGURE_DATA);
+        saveState(currentState);
+        renderMonograph(currentState);
+        setSyncIndicator('ready', 'Default Restored');
+        showBanner('Restored default Nobel Laureate spotlight data for <strong>Amim Ahsan</strong>.', 'info');
+      });
+
+      // Utility helpers
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function escapeAttribute(str) {
+        return String(str || '').replace(/"/g, '&quot;');
+      }
+
+      function sanitizeUrl(url) {
+        const trimmed = (url || '').trim();
+        if (trimmed.startsWith('https://') || trimmed.startsWith('http://') || trimmed.startsWith('#')) {
+          return trimmed;
+        }
+        return DEFAULT_SOURCE_URL;
+      }
+
+      function resolveRelativeUrl(href, baseUrl) {
+        try {
+          return new URL(href, baseUrl).href;
+        } catch (_) {
+          return baseUrl;
+        }
+      }
+
+      // Safely format simple *italic* or **bold** after escaping HTML
+      function formatInlineEmphasis(text) {
+        let safe = escapeHtml(text);
+        safe = safe.replace(/\*\*(.+?)\*\*/g, '<strong class="text-ink font-semibold">$1</strong>');
+        safe = safe.replace(/\*(.+?)\*/g, '<em>$1</em>');
+        return safe;
+      }
+
+      // Initial render and non-intrusive background fetch attempt
+      renderMonograph(currentState);
+      window.addEventListener('DOMContentLoaded', () => {
+        syncFromSource(currentState.sourceUrl);
+      });
+    })();
+  </script>
+</body>
+</html>
